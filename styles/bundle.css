@@ -1,0 +1,51 @@
+.m-container-narrow {
+    max-width: 1280px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1.6rem;
+    padding-right: 1.6rem
+}
+
+.m-container-narrow:before,
+.m-container-narrow:after {
+    display: table;
+    content: " "
+}
+
+.m-container-narrow:after {
+    clear: both
+}
+
+@media(min-width: 768px) {
+    .m-container-narrow {
+        padding-left: 4rem;
+        padding-right: 4rem
+    }
+}
+
+.m-container-wide {
+    max-width: 1600px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1.6rem;
+    padding-right: 1.6rem
+}
+
+.m-container-wide:before,
+.m-container-wide:after {
+    display: table;
+    content: " "
+}
+
+.m-container-wide:after {
+    clear: both
+}
+
+@media(min-width: 768px) {
+    .m-container-wide {
+        padding-left: 4rem;
+        padding-right: 4rem
+    }
+}
+
+/*# sourceMappingURL=bundle.css.map */
